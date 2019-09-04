@@ -36,17 +36,10 @@ Audio instructing modules to instruct about the weight n size of the goods packe
 8. Machine should be ready by 2 weeks
 
 
-|OBJECTIVES             | CONSTRAINTS              | FUNCTIONS      |
-|-----------------------|--------------------------|----------------|
-|1.Must carryout        |1.Machine should cost     |1.Loading and unloading|
-loading/unloading      around Rs5000-Rs7000 only     of goods
-of goods easily         |2.Machine should be  |    |2.Sense the size and| 
- the                     delivered within  2 weeks   weight of goods
-|2.It must be compact|  |3.Machine must be of size| 
-  and easily handled      5*5feet
-|3.Machine should |
- be stable on ground
-|4.Machine should be |
-energy efficient
-|5.It should have LED bulbs|
- for working at night time
+| OBJECTIVES    | CONSTRAINTS | FEATURES |
+| ------------- | ------------- | ------- |
+| Must carryout the loading/unloading of goods easily  | Machine should cost around Rs5000-Rs7000 only  |Loading and unloading of goods|
+| It must be compact and easily handled | Machine should be ready by 2 weeks  | Sense the size and weight of goods  |
+| Machine should be stable on ground   | Machine must be size 0f5*5feet |
+ |Machine should be energy efficient |
+|It should have LED bulbs for working at night |
