@@ -28,7 +28,7 @@ help human and reducing cost in repetitive movement transportation activities. [
 
 # Existing solutions
 
-- .Forked Vehicle
+- 1-Forked Vehicle
 
 Forked vehicle is very popular type of AGV because of their versatility
 
@@ -122,7 +122,7 @@ Before the forklifts were invented, many factories and warehouses used ropes, ca
 
 It eliminates the need for manpower and reduces the amount of time                    required to move goods. Forklifts also allow companies to move things up and down to higher locations than what could be reached by hand.[6]
 
-- Tow vehicle.
+2- Tow vehicle.
 
 Tow AGV is designed to pull wheeled cart. This vehicle is
 
@@ -165,7 +165,7 @@ Advantages:
 
 
 
-- Robotic Arm
+3- Robotic Arm
 
 A robotic arm is a type of mechanical arm, usually programmable, with similar functions to a human arm; the arm may be the sum total of the mechanism or may be part of a more complex robot. The links of such a manipulator are connected by joints allowing either rotational motion (such as in an articulated robot) or translational (linear) displacement. The links of the manipulator can be considered to form a kinematic chain. The terminus of the kinematic chain of the manipulator is called the end effector and it is analogous to the human hand. [11]
 
