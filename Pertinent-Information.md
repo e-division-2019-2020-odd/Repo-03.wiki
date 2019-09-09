@@ -56,21 +56,21 @@ _Fig.1 Forklift [3]_
 
 Truck Frame is the most vital component which forms the base of the machine. All of the key components of the forklift including wheels, counterweight and mast are attached to the truck frame.
 
-1. Counterweight
+2. Counterweight
 
 The Counterweight is a cast iron weight attached to the rear part of the forklift. The aim of the counterweight is to counter balance the load that is being lifted. On Electric Forklift, Counterweight is fixed to the lead-acid battery.
 
-1. Power Source
+3. Power Source
 
 The forklift&#39;s power source consists of an internal combustion engine. The engine can be fueled by LPG, CNG, diesel and natural gas. Electric Forklifts derive power from fuel cells or Lead Acid Batteries.
 
 
 
-1. Carriage
+4. Carriage
 
 The carriage serves as the base to the forklift. The Carriage is fixed on mast rails so that it can be easily moved upward and downward.
 
-1. Mast
+5. Mast
 
 The Mast is a vertical part that lifts up and pushes down the loads. The Mast component consists of Interlocking Rails that offers horizontal control. Like Carriage, Mast may be equipped with rollers. [4]
 
