@@ -404,6 +404,15 @@ Table 1 Information Collected by various sources
 | 6 |   | Drawer Rails | These slide to allow movement | https://www.eurofitdirect.co.uk/pages/drawer-systems-what-is-the-difference-between-a-drawer-slide-and-a-runner |
 
 
+## COST ESTIMATION
+| COMPONENTS | COST (in INR) |
+| --- | --- |
+| Arduino Mega 2560 | 745 |
+| 12V DC Motor X2 | 190x2= 380 |
+| Robotic Arm with 4 Servo SG90 | 1899 |
+| Breadboard | 150 |
+| 6v Lead-acid battery | 530 |
+| Total | 3174 |
 
 # References
 
