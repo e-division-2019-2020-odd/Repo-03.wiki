@@ -14,8 +14,7 @@
 
 # BLACK BOX MODEL:
 
-![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/blackbox2.0.png)
-
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/boxwa.png)
 
 
 # Task 2.3:
@@ -62,7 +61,8 @@
 
 # FUNCTION TREE
 
-
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/flow.png)
+   
 
 
 
@@ -90,6 +90,8 @@ Task 2.3.2:
 
  GLASS BOX
 
+
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/glassbox.jpg)
 
 
 
