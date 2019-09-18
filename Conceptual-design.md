@@ -14,15 +14,7 @@
 
 # BLACK BOX MODEL:
 
-
-
-Electrical energy                    Mechanical energy
-
-Packed goods                      Packed goods
-
-Information to                         Goods are loaded
-
- load and unload                       and unloaded
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/blackbox2.0.png)
 
 
 
