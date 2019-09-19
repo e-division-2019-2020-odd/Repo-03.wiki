@@ -39,15 +39,6 @@
 
 #
 
-#
-
-#
-
-#
-
-#
-
-#
 
 #
 
@@ -113,3 +104,12 @@ MORPHOLOGICAL CHART:
 | 3.Inputs | Goods | Energy | Data/instructions |   |
 | 4.Movement | Robotic arm | Forklift | Hydraulic lift | Conveyor belt |
 | 5.Acknowledgement | Alarm | Beep sound | Light indication | Displaying the message |
+
+1. ROBOTIC ARM
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/WhatsApp%20Image%202019-09-19%20at%208.12.46%20AM.jpeg)
+
+2.FORKLIFT
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/WhatsApp%20Image%202019-09-19%20at%208.12.46%20AM%20(2).jpeg)
+
+3. MINI CRANE
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/WhatsApp%20Image%202019-09-19%20at%208.12.46%20AM%20(1).jpeg)
