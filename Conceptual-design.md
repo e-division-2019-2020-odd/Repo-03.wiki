@@ -118,4 +118,4 @@ MORPHOLOGICAL CHART:
 
 
 3. MINI CRANE
-![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/WhatsApp%20Image%202019-09-19%20at%208.12.46%20AM%20(1).jpeg)
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/MINI%20CRANE.jpg)
