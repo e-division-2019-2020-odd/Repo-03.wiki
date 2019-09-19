@@ -77,6 +77,7 @@
 
 
 
+
 Task 2.3.2:
 
  GLASS BOX
@@ -109,13 +110,13 @@ MORPHOLOGICAL CHART:
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/ROBOTIC%20ARM.jpeg)
 
 
-
-
 2.FORKLIFT
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/FORKLIFT.jpg)
 
 
-
-
 3. MINI CRANE
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/MINI%20CRANE.jpg)
+
+
+4. CONVEYOR BELT
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/CONVEYOR%20BELT.jpg)
