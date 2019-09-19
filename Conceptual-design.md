@@ -106,7 +106,7 @@ MORPHOLOGICAL CHART:
 | 5.Acknowledgement | Alarm | Beep sound | Light indication | Displaying the message |
 
 1. ROBOTIC ARM
-![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/WhatsApp%20Image%202019-09-19%20at%208.12.46%20AM.jpeg)
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/ROBOTIC%20ARM.jpeg)
 
 2.FORKLIFT
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/WhatsApp%20Image%202019-09-19%20at%208.12.46%20AM%20(2).jpeg)
