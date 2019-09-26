@@ -80,10 +80,21 @@
 
 Task 2.3.2:
 
- GLASS BOX
+| **SL.NO.** | **FUNCTIONS** |
+| --- | --- |
+| 1 | It should sense the arrival of the goods. |
+| 2 | It should store the product. |
+| 3 | Lifting the product. |
+| 4 | Moving the product. |
+| 5 | Controlling the speed of the machine. |
+| 6 | Holding the product. |
+| 7 | Putting down the product. |
+ 
+GLASS BOX:
+
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/GBGBG.png)
 
 
-![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/glassbox.jpg)
 
 
 
@@ -101,9 +112,9 @@ MORPHOLOGICAL CHART:
 | FUNCTIONS | MEAN1 | MEAN2 | MEAN3 | MEAN4 |
 | --- | --- | --- | --- | --- |
 | 1.Sensing | IR sensor | Ultrasonic sensor | Pressure sensor | Touch sensor |
-| 2.Controller | Semi-automatic | Remote control | Voice control | Buttons |
-| 3.Inputs | Goods | Energy | Data/instructions |   |
-| 4.Movement | Robotic arm | Forklift | Hydraulic lift | Conveyor belt |
+| 2.Controller | App | Remote control | Voice control | Buttons |
+| 3.Grabbing device  | Hook| Claw | Electromagnet  |   |
+| 4.Movement | Wheels|Belt Drive| | |
 | 5.Acknowledgement | Alarm | Beep sound | Light indication | Displaying the message |
 
 1. ROBOTIC ARM
