@@ -90,6 +90,31 @@ Task 2.3.2:
 | 6 | Holding the product. |
 | 7 | Putting down the product. |
  
+|
+**LOADING** |   |   |
+| --- | --- | --- |
+| S.no. | User action | System behavior |
+| 1. | on the switch |   |
+| 2. |   | Machine turn ON&#39;s |
+| 3. |   | Senses the good |
+|   |   |   |
+| 4. |   | Machine starts moving |
+| **MOVEMENTOF GOODS** |   |   |
+| 5. | Commands are given to load the materials |   |
+| 6. | Start loading materials &amp; items |   |
+| 7. |   | Check the size of material &amp; items |
+| 8. |   | If appropriate machines starts loading |
+| 9. |   | If not, rejects with red light indication |
+| 10. | User changes load |   |
+| 11. |   | Grabs and picks the load |
+| 12. |   | Moves the goods |
+|   | **Unloading the materials** |   |
+| 13. | Give command via remote |   |
+| 14. |   | Receives &amp; processes the command |
+| 15. | User gives the exact place of unloading |   |
+| 16. |   | Machine receives &amp; processes the command |
+| 17. |   | Machine unloads the load at required place |
+| 18. |   | Machine turns off |
 GLASS BOX:
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/GBGBG.png)
