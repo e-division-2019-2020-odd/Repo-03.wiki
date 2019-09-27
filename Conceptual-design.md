@@ -145,16 +145,15 @@ MORPHOLOGICAL CHART:
 | 5.Acknowledgement | Alarm | Beep sound | Light indication | Displaying the message |
 
 1. ROBOTIC ARM
-![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/ROBOTIC%20ARM.jpeg)
 
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/arm.jpeg)
 
 2.FORKLIFT
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/FORKLIFT.jpg)
 
 
 3. MINI CRANE
-![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/MINI%20CRANE.jpg)
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/crane.jpeg)
 
-
-4. CONVEYOR BELT
-![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/CONVEYOR%20BELT.jpg)
+4.BUggy loader
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/buggy.jpeg)
