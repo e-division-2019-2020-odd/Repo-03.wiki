@@ -115,6 +115,8 @@ Task 2.3.2:
 | 16. |   | Machine receives &amp; processes the command |
 | 17. |   | Machine unloads the load at required place |
 | 18. |   | Machine turns off |
+
+
 GLASS BOX:
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/GBGBG.png)
