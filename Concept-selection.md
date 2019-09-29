@@ -1,0 +1,58 @@
+Conceptual design
+
+Assign weightage for the stated objectives
+
+| Objectives |  weightage |
+| --- | --- |
+| sensing ability |     7 |
+| Efficiency |    9 |
+| Light in weight |    4 |
+| Semi-automatic |    5 |
+|   |   |
+
+
+
+PUGH chart
+
+| objectives | Robotic arm | forklift | Minicrane | Buggy loader |
+| --- | --- | --- | --- | --- |
+| Sensing ability | ++ | + | Datum | \_ \_ |
+| Efficiency | + | ++ | Datum | \_ |
+| Light in weight | + | \_ | Datum | ++ |
+| Semi-automatic | \_ | \_ | Datum | + |
+| +score | 27 | 25 | 0 | 13 |
+| -score | -1 | -9 | 0 | -23 |
+| total | 26 | 16 | 0 | -10 |
+
+JUSTIFICATIONS
+
+| design | objective | Score given | Justification |
+| --- | --- | --- | --- |
+| 1 | Sensing ability | ++ | Robotic arm is has very excellent sensing ability it can sense the inputs given through aurdino |
+|   | Efficiency | + | Robotic arm is efficient enough to perform the work assigned to it. |
+|   | Light in weight | + | Robotic arm is also light in weight which can weigh almost 2kg |
+|   | Semi-automatic | - | As it includes less human intervention it is less efficient |
+
+
+
+| Design no | objective | Score given | Justification |
+| --- | --- | --- | --- |
+| 2 | Sensing ability | + | Forklift can also the input given through aurduino |
+|   | Efficiency | ++ | Forklift is very efficient in carrying out the work given |
+|   | Light in weight | - | Forklift can weight up to 2.5kg |
+|   | Semi automatic | - | Forklift includes only 33% of human intervention |
+| Design no | objectives | Score given | justification |
+| 4 | Sensing ability | \_ \_ | Buggy  loader is not good at sensing as it is not made up of any sensors |
+|   | Efficiency | - | Les efficient when compared to other designs |
+|   | Light in weight | ++ | It has less about 1.5kg |
+|   | Semi automatic | + | It has about 80% of human intervention. |
+
+Sub systems
+
+1. Control unit.
+
+2. Locomotive unit
+
+3. Moving unit.
+
+4. Dispensing unit
