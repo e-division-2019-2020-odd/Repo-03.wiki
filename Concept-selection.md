@@ -1,6 +1,6 @@
-Conceptual design
+_**Conceptual design**_
 
-Assign weightage for the stated objectives
+**Assign weightage for the stated objectives**
 
 | Objectives |  weightage |
 | --- | --- |
@@ -12,7 +12,7 @@ Assign weightage for the stated objectives
 
 
 
-PUGH chart
+**PUGH chart**
 
 | objectives | Robotic arm | forklift | Minicrane | Buggy loader |
 | --- | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ PUGH chart
 | -score | -1 | -9 | 0 | -23 |
 | total | 26 | 16 | 0 | -10 |
 
-JUSTIFICATIONS
+**JUSTIFICATIONS**
 
 | design | objective | Score given | Justification |
 | --- | --- | --- | --- |
@@ -47,7 +47,7 @@ JUSTIFICATIONS
 |   | Light in weight | ++ | It has less about 1.5kg |
 |   | Semi automatic | + | It has about 80% of human intervention. |
 
-Sub systems
+**Sub systems**
 
 1. Control unit.
 
@@ -56,3 +56,8 @@ Sub systems
 3. Moving unit.
 
 4. Dispensing unit
+
+
+
+**CLUSTERING OF SUB-SYSTEM**
+
