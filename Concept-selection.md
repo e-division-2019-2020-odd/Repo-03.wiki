@@ -41,9 +41,9 @@ _**Conceptual design**_
 |   | Efficiency | ++ | Forklift is very efficient in carrying out the work given |
 |   | Light in weight | - | Forklift can weight up to 2.5kg |
 |   | Semi automatic | - | Forklift includes only 33% of human intervention |
-| Design no | objectives | Score given | justification |
+| Design no | objectives | Score given | Justification |
 | 4 | Sensing ability | \_ \_ | Buggy  loader is not good at sensing as it is not made up of any sensors |
-|   | Efficiency | - | Les efficient when compared to other designs |
+|   | Efficiency | - | Less efficient when compared to other designs |
 |   | Light in weight | ++ | It has less about 1.5kg |
 |   | Semi automatic | + | It has about 80% of human intervention. |
 
