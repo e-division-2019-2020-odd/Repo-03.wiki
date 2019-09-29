@@ -63,3 +63,58 @@ _**Conceptual design**_
 
 **CLUSTERING OF SUB-SYSTEM**
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/CLUSTRUING.png)
+
+
+
+
+
+
+
+
+## **Interactions**  **between subsystems**
+
+### **CONTROL UNIT :**
+
+| **Control unit** | **Input** | **Locomotive unit** | **Moving unit** |
+| --- | --- | --- | --- |
+|   | Material | 0 | 0 |
+|   | Data | 1 | 0 |
+|   | Energy | 0 | 0 |
+|   | Spatial arrangement | 0 | 0 |
+
+JUSTIFICATION:-
+
+1. Control unit sends input data in the form of Bluetooth signal for actuation in response with locomotory unit.(DATA)
+2. Display unit displays the total count of boxes in response to control unit.(DATA)
+
+### **LOCOMOTIVE UNIT :**
+
+| **Locomotive unit** | **Input** | **Control unit** | **Moving unit** |
+| --- | --- | --- | --- |
+|   | Material | 0 | 0 |
+|   | Data | 1 | 1 |
+|   | Energy | 0 | 1 |
+|   | Spatial arrangement | 0 | 1 |
+
+JUSTIFICATION:-
+
+1. Locomotory unit responses the input data provided by control unit for actuation.(DATA)
+2. Locomotory unit sends data in response to load and unload the object.(DATA)
+3. Energy is transferred from locomotive to pick and place unit in order to achieve arm movement.(ENERGY)
+4. Pick and place robot is longitudinally aligned to locomotive unit.(SPATIAL ARRANGEMENT)
+
+### **MOVING UNIT :**
+
+| **Moving unit** | **Input** | **Control unit** | **Locomotive unit** |
+| --- | --- | --- | --- |
+|   | Material | 0 | 0 |
+|   | Data | 0 | 1 |
+|   | Energy | 0 | 1 |
+|   | Spatial arrangement | 0 | 1 |
+
+JUSTIFICATION:-
+
+1. Moving unit receives data to load and unload the boxes in response to locomotory unit.(DATA)
+2. Energy is transferred from locomotive to load and unload unit in order to achieve arm movement.(ENERGY)
+3. Robotic Arm is longitudinally aligned to locomotive unit.(SPATIAL ARRANGEMENT)
+
