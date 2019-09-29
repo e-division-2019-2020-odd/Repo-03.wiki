@@ -47,6 +47,15 @@ _**Conceptual design**_
 |   | Light in weight | ++ | It has less about 1.5kg |
 |   | Semi automatic | + | It has about 80% of human intervention. |
 
+
+
+# PRODUCT ARCHITECTURE
+4. SELECTED DESIGN\
+*ROBOTIC ARM
+
+**CLUSTERING OF SUB-SYSTEM**
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/CLUSTRUING.png)
+
 **Sub systems**
 
 1. Control unit.
@@ -56,15 +65,6 @@ _**Conceptual design**_
 3. Moving unit.
 
 4. Dispensing unit
-
-# PRODUCT ARCHITECTURE
-4. SELECTED DESIGN
-*ROBOTIC ARM
-
-**CLUSTERING OF SUB-SYSTEM**
-![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/CLUSTRUING.png)
-
-
 
 
 
