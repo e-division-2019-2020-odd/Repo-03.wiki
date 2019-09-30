@@ -43,7 +43,7 @@ _**Conceptual design**_
 |   | Semi automatic | - | Forklift includes only 33% of human intervention |
 
 | Design 4 | objectives | Score given | Justification |
-|  | Sensing ability | \_ \_ | Buggy  loader is not good at sensing as it is not made up of any sensors |
+|  | Sensing ability | \_ \_ | Buggy  loader is not good at sensing as it doesnot have  any sensors |
 |   | Efficiency | - | Less efficient when compared to other designs |
 |   | Light in weight | ++ | It has less about 1.5kg |
 |   | Semi automatic | + | It has about 80% of human intervention. |
