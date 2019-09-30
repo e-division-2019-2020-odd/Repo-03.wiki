@@ -26,23 +26,24 @@ _**Conceptual design**_
 
 **JUSTIFICATIONS**
 
-| design | objective | Score given | Justification |
+| design 1 | objective | Score given | Justification |
 | --- | --- | --- | --- |
-| 1 | Sensing ability | ++ | Robotic arm is has very excellent sensing ability it can sense the inputs given through aurdino |
+|  | Sensing ability | ++ | Robotic arm is has very excellent sensing ability it can sense the inputs given through aurdino |
 |   | Efficiency | + | Robotic arm is efficient enough to perform the work assigned to it. |
 |   | Light in weight | + | Robotic arm is also light in weight which can weigh almost 2kg |
 |   | Semi-automatic | - | As it includes less human intervention it is less efficient |
 
 
 
-| Design no | objective | Score given | Justification |
+| Design 2 | objective | Score given | Justification |
 | --- | --- | --- | --- |
-| 2 | Sensing ability | + | Forklift can also the input given through aurduino |
+|  | Sensing ability | + | Forklift can also the input given through aurduino |
 |   | Efficiency | ++ | Forklift is very efficient in carrying out the work given |
 |   | Light in weight | - | Forklift can weight up to 2.5kg |
 |   | Semi automatic | - | Forklift includes only 33% of human intervention |
-| Design no | objectives | Score given | Justification |
-| 4 | Sensing ability | \_ \_ | Buggy  loader is not good at sensing as it is not made up of any sensors |
+
+| Design 4 | objectives | Score given | Justification |
+|  | Sensing ability | \_ \_ | Buggy  loader is not good at sensing as it is not made up of any sensors |
 |   | Efficiency | - | Less efficient when compared to other designs |
 |   | Light in weight | ++ | It has less about 1.5kg |
 |   | Semi automatic | + | It has about 80% of human intervention. |
