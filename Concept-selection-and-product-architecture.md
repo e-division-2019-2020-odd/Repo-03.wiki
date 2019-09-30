@@ -52,6 +52,7 @@ _**Conceptual design**_
 # PRODUCT ARCHITECTURE
 4. SELECTED DESIGN\
 *ROBOTIC ARM
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/12.jpeg)
 
 **CLUSTERING OF SUB-SYSTEM**
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/CLUSTRUING.png)
@@ -67,6 +68,7 @@ _**Conceptual design**_
 4. Dispensing unit
 
 
+COMPONENT HIERARCHY
 
 
 
