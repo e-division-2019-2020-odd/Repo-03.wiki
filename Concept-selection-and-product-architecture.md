@@ -42,13 +42,22 @@ _**Conceptual design**_
 |   | Light in weight | - | Forklift can weight up to 2.5kg |
 |   | Semi automatic | - | Forklift includes only 33% of human intervention |
 
-| Design 4 | objectives | Score given | Justification |
-|  | Sensing ability | \_ \_ | Buggy  loader is not good at sensing as it doesnot have  any sensors |
-|   | Efficiency | - | Less efficient when compared to other designs |
+**DESIGN 3**
+
+| **OBJECTIVES** | **SCORE GIVEN** | **JUSTIFICATION** |
+| --- | --- | --- |
+| LOCOMOTIVE | 0 | DATUM |
+| WIRELESS | 0| DATUM |
+| RUGGED | 0| DATUM |
+| APPEARANCE |0 | DATUM |
+| USER FRIENDLY | 0 | DATUM |
+
+| Design no | objectives | Score given | justification |
+| --- | --- | --- | --- |
+| 4 | Sensing ability | \_ \_ | Buggy  loader is not good at sensing as it is not made up of any sensors |
+|   | Efficiency | - | Les efficient when compared to other designs |
 |   | Light in weight | ++ | It has less about 1.5kg |
 |   | Semi automatic | + | It has about 80% of human intervention. |
-
-
 
 # PRODUCT ARCHITECTURE
 4. SELECTED DESIGN\
