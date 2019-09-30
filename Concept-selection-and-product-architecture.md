@@ -67,8 +67,10 @@ _**Conceptual design**_
 
 4. Dispensing unit
 
+## component hierarchy
 
-COMPONENT HIERARCHY
+
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/component.jpg)
 
 
 
@@ -79,10 +81,10 @@ COMPONENT HIERARCHY
 
 | **Control unit** | **Input** | **Locomotive unit** | **Moving unit** |
 | --- | --- | --- | --- |
-|   | Material | 0 | 0 |
-|   | Data | 1 | 0 |
-|   | Energy | 0 | 0 |
-|   | Spatial arrangement | 0 | 0 |
+|   | Material | no | no |
+|   | Data | yes | no |
+|   | Energy | no | no |
+|   | Spatial arrangement | no | no |
 
 JUSTIFICATION:-
 
@@ -93,10 +95,10 @@ JUSTIFICATION:-
 
 | **Locomotive unit** | **Input** | **Control unit** | **Moving unit** |
 | --- | --- | --- | --- |
-|   | Material | 0 | 0 |
-|   | Data | 1 | 1 |
-|   | Energy | 0 | 1 |
-|   | Spatial arrangement | 0 | 1 |
+|   | Material | no| no |
+|   | Data | yes | yes|
+|   | Energy | no | yes |
+|   | Spatial arrangement | no | yes |
 
 JUSTIFICATION:-
 
@@ -109,10 +111,10 @@ JUSTIFICATION:-
 
 | **Moving unit** | **Input** | **Control unit** | **Locomotive unit** |
 | --- | --- | --- | --- |
-|   | Material | 0 | 0 |
-|   | Data | 0 | 1 |
-|   | Energy | 0 | 1 |
-|   | Spatial arrangement | 0 | 1 |
+|   | Material | no | no |
+|   | Data | no | yes |
+|   | Energy | no | yes |
+|   | Spatial arrangement | no | yes |
 
 JUSTIFICATION:-
 
