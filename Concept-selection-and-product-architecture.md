@@ -1,8 +1,8 @@
 _**Conceptual design**_
 
-**Assign weightage for the stated objectives**
+## **1.**WEIGHTS ASSIGNED TO PRIORITIZED OBJECTIVES****
 
-| Objectives |  weightage |
+| Objectives |  Weightage |
 | --- | --- |
 | sensing ability |     7 |
 | Efficiency |    9 |
@@ -12,7 +12,7 @@ _**Conceptual design**_
 
 
 
-**PUGH chart**
+## **2.**PUGH CHART****
 
 | objectives | Robotic arm | forklift | Minicrane | Buggy loader |
 | --- | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ _**Conceptual design**_
 | -score | -1 | -9 | 0 | -23 |
 | total | 26 | 16 | 0 | -10 |
 
-**JUSTIFICATIONS**
+## **3.**JUSTIFICATIONS OF PUGH CHART****
 
 | design 1 | objective | Score given | Justification |
 | --- | --- | --- | --- |
@@ -60,16 +60,15 @@ _**Conceptual design**_
 |   | Semi automatic | + | It has about 80% of human intervention. |
 
 # PRODUCT ARCHITECTURE
-4. SELECTED DESIGN\
+## **4. SELECTED DESIGN\**
 *ROBOTIC ARM
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/12.jpeg)
 
 
-
-**CLUSTERING OF SUB-SYSTEM**
+**## 5. CLUSTERING OF SUB-SYSTEMS**
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/CLUSTRUING.png)
 
-**Sub systems**
+## ** 6.**IDENTIFIED LIST OF SUB-SYSTEMS****
 
 1. Control unit.
 
@@ -79,7 +78,7 @@ _**Conceptual design**_
 
 4. Dispensing unit
 
-## ** Component hierarchy**
+## **7. FUNCTIONAL TREE V/S COMPONENT HIERARCHY**
 
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/Untitled.png)
@@ -87,7 +86,7 @@ _**Conceptual design**_
 
 
 
-## **Interactions**  **between subsystems**
+## ** 8. **SYSTEM INTERACTION DETAILS****
 
 ### **CONTROL UNIT :**
 
