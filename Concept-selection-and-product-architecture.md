@@ -64,6 +64,8 @@ _**Conceptual design**_
 *ROBOTIC ARM
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/12.jpeg)
 
+
+
 **CLUSTERING OF SUB-SYSTEM**
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/CLUSTRUING.png)
 
@@ -77,10 +79,10 @@ _**Conceptual design**_
 
 4. Dispensing unit
 
-## component hierarchy
+## ** Component hierarchy**
 
 
-![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/component.jpg)
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/Untitled.png)
 
 
 
