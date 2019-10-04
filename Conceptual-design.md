@@ -141,7 +141,7 @@ MORPHOLOGICAL CHART:
 | 1.Sensing | IR sensor | Ultrasonic sensor | Pressure sensor | Touch sensor |
 | 2.Controller | App | Remote control | Voice control | Buttons |
 | 3.Grabbing device  | Hook| Claw | Electromagnet  |   |
-| 4.Movement | Wheels|Belt Drive| | |
+| 4.Movement | Wheels|Belt Drive|Rollers |Caterpilar wheels |
 | 5.Acknowledgement | Alarm | Beep sound | Light indication | Displaying the message |
 
 1. ROBOTIC ARM
