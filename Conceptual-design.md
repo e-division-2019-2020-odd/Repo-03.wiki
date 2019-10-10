@@ -151,13 +151,14 @@ MORPHOLOGICAL CHART:
 *Adruino controlled
 *Ultrasonic sensor
 *Wheels
-
+*Alarm
 2.FORKLIFT
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/FORKLIFT.jpg)
 
 *Remote control
 *Pressure sensor
 *Wheels
+*Displaying the message
 
 
 3. MINI CRANE
@@ -165,7 +166,11 @@ MORPHOLOGICAL CHART:
 *Buttons
 *IR sensor
 *Wheels
+*Beep sound
 
 4.BUggy loader
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/buggy.jpeg)
-*
+*Remote
+*Touch sensor
+*Wheels
+*Light indication
