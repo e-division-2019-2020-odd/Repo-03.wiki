@@ -166,7 +166,7 @@ MORPHOLOGICAL CHART:
 *Buttons
 *IR sensor
 *Wheels
-*Beep sound
+*Alarm with Beep sound
 
 4.BUggy loader
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/buggy.jpeg)
