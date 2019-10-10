@@ -148,12 +148,24 @@ MORPHOLOGICAL CHART:
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/arm.jpeg)
 
+*Adruino controlled
+*Ultrasonic sensor
+*Wheels
+
 2.FORKLIFT
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/FORKLIFT.jpg)
+
+*Remote control
+*Pressure sensor
+*Wheels
 
 
 3. MINI CRANE
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/crane.jpeg)
+*Buttons
+*IR sensor
+*Wheels
 
 4.BUggy loader
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/buggy.jpeg)
+*
