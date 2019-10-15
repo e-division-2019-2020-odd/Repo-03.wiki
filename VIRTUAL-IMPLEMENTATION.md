@@ -41,3 +41,9 @@ BILL OF MATERIALS(BOM);
 | 2.  |Micro servo motor   |  | 5gm-cm, 360⁰ | 1 | - |
 
 
+
+
+FLOW CHART:
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/flow%20chat1.png)
+
+
