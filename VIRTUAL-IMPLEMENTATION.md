@@ -30,6 +30,8 @@ ROLL NO.: 545
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/3.png)
 
 
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/12.jpg)
+
 
 BILL OF MATERIALS(BOM);
 
