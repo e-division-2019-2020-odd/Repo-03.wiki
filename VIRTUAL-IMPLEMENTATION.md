@@ -7,6 +7,8 @@ ROLL NUMBER:554
 
 3D MODEL:
 
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/3cd43bc4e1cf29f9d418a972f97451799f2774b2/1.2.jpg)
+
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/Untitled.jpg)
 
