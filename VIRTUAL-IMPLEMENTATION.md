@@ -77,6 +77,14 @@ BILL OF MATERIALS(BOM);
 |2. |DC MOTORS|-|12V,10rpm|4|-|
 | 3.  |Micro servo motor   | - | 5gm-cm, 360⁰ | 1 | - |
 
+CIRCUIT DIAGRAM:
+
+
+
+
+
+
+
 SUBSYSTEM 4.
 
 EKNATH NAIK 
