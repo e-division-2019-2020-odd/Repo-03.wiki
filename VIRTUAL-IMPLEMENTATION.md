@@ -77,11 +77,12 @@ BILL OF MATERIALS(BOM);
 |2. |DC MOTORS|-|12V,10rpm|4|-|
 | 3.  |Micro servo motor   |  | 5gm-cm, 360⁰ | 1 | - |
 
-SUBSYSTEM 4
-EKNATH NAIK 
-ROLL NO. 501
+SUBSYSTEM 4.
 
-![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/EROBOTIC%20FUARMMMpng.png)
+EKNATH NAIK 
+
+ROLL NO. 501
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/FINAL%20ARM%202.png)
 
 
 
