@@ -57,3 +57,21 @@ FLOW CHART:
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/flow%20chat1.png)
 
 
+SUB-SYSTEM:3
+
+NAME: SUSHILKUMAR.MADIKAR
+
+ROLL NO.: 518
+
+3D MODEL :
+
+
+
+
+
+BILL OF MATERIALS(BOM);
+
+| Sl no. | Part name | Materials with which the part is made | Description about the part | Quantity required | Fabrication |
+| --- | --- | --- | --- | --- | --- |
+| 1. | BASE | Acrylic sheet | Tough, high strength(20\*15\*4.5)cm | 1 | Cutting |
+| 2.  |Micro servo motor   |  | 5gm-cm, 360⁰ | 1 | - |
