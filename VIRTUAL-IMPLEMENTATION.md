@@ -74,4 +74,5 @@ BILL OF MATERIALS(BOM);
 | Sl no. | Part name | Materials with which the part is made | Description about the part | Quantity required | Fabrication |
 | --- | --- | --- | --- | --- | --- |
 | 1. | BASE | Acrylic sheet | Tough, high strength(20\*15\*4.5)cm | 1 | Cutting |
-| 2.  |Micro servo motor   |  | 5gm-cm, 360⁰ | 1 | - |
+|2. |DC MOTORS|-|12V,10rpm|4|-|
+| 3.  |Micro servo motor   |  | 5gm-cm, 360⁰ | 1 | - |
