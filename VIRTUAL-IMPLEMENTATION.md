@@ -47,7 +47,7 @@ BILL OF MATERIALS(BOM);
 
 | Sl no. | Part name | Materials with which the part is made | Description about the part | Quantity required | Fabrication |
 | --- | --- | --- | --- | --- | --- |
-| 1. | Fore Arm | Acrylic sheet | Tough, high strength(20\*20\*30)cm | 1 | Cutting |
+| 1. | UPPER Arm | Acrylic sheet | Tough, high strength(20\*20\*30)cm | 1 | Cutting |
 | 2.  |Micro servo motor   |  | 5gm-cm, 360⁰ | 1 | - |
 
 
@@ -83,11 +83,11 @@ ROLL NO. 501
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/EROBOTIC%20FUARMMMpng.png)
 
-![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/12.jpg)
+
 
 
 
 | Sl no. | Part name | Materials with which the part is made | Description about the part | Quantity required | Fabrication |
 | --- | --- | --- | --- | --- | --- |
-| 1. | Fore Arm | Acrylic sheet | Tough, high strength(20\*20\*30)cm | 1 | Cutting |
+| 1. |  FORE Arm | Acrylic sheet | Tough, high strength(20\*20\*30)cm | 1 | Cutting |
 | 2.  |Micro servo motor   |  | 5gm-cm, 360⁰ | 1 | - |
