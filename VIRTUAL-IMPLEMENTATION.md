@@ -9,6 +9,8 @@ ROLL NUMBER:554
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/3cd43bc4e1cf29f9d418a972f97451799f2774b2/1.2.jpg)
 
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/2.3.jpg)
+
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/Untitled.jpg)
 
@@ -16,7 +18,7 @@ BILL OF MATERIALS
 
 |SL NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE UP OF|DESCRIPTION ABOUT THE PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED|
 |---|---|---|---|---|---|
-|1|WHEEL|PLASTIC|40*20|4|-|
+|1|WHEEL|PLASTIC|40*20|4|CUTTING|
 |2|DC MOTORS|-|12V,10rpm|4|-|
 
 FLOWCHART:
