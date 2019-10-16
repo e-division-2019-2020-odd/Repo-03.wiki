@@ -75,7 +75,7 @@ BILL OF MATERIALS(BOM);
 | --- | --- | --- | --- | --- | --- |
 | 1. | BASE | Acrylic sheet | Tough, high strength(20\*15\*4.5)cm | 1 | Cutting |
 |2. |DC MOTORS|-|12V,10rpm|4|-|
-| 3.  |Micro servo motor   |  | 5gm-cm, 360⁰ | 1 | - |
+| 3.  |Micro servo motor   | - | 5gm-cm, 360⁰ | 1 | - |
 
 SUBSYSTEM 4.
 
