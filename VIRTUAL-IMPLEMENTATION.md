@@ -18,6 +18,7 @@ BILL OF MATERIALS
 |2|DC MOTORS|-|12V,10rpm|4|-|
 
 FLOWCHART:
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/FLOWCHART.png)
 
 
 CIRCUIT DIAGRAM:
