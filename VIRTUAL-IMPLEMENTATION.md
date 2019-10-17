@@ -1,9 +1,9 @@
-SUB SYSTEM 1 : WHEEL
+**SUB SYSTEM 1 : WHEEL**
 
 
-NAME:ANUSHA ANGADI
+**NAME:ANUSHA ANGADI**
 
-ROLL NUMBER:554
+**ROLL NUMBER:554**
 
 3D MODEL:
 
@@ -32,11 +32,11 @@ CIRCUIT DIAGRAM:
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/CIRCUIT%20NEW.png)
 
-SUB-SYSTEM:2
+**SUB-SYSTEM:2**
 
-NAME: YUGANDHARA. S. ADAKE
+**NAME: YUGANDHARA. S. ADAKE**
 
-ROLL NO.: 545
+**ROLL NO.: 545**
 
 3D MODEL:
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/3.png)
@@ -49,7 +49,7 @@ BILL OF MATERIALS(BOM);
 
 | Sl no. | Part name | Materials with which the part is made | Description about the part | Quantity required | Fabrication |
 | --- | --- | --- | --- | --- | --- |
-| 1. | UPPER Arm | Acrylic sheet | Tough, high strength(20\*20\*30)cm | 1 | Cutting |
+| 1. | Fore Arm | Acrylic sheet | Tough, high strength(20\*20\*30)cm | 1 | Cutting |
 | 2.  |Micro servo motor   |  | 5gm-cm, 360⁰ | 1 | - |
 
 
@@ -62,11 +62,11 @@ FLOW CHART:
 CIRCUIT DIAGRAM
 ![](https://www.allaboutcircuits.com/uploads/articles/servo-arduino_.jpg)
 
-SUB-SYSTEM:3
+**SUB-SYSTEM:3**
 
-NAME: SUSHILKUMAR.MADIKAR
+**NAME: SUSHILKUMAR.MADIKAR**
 
-ROLL NO.: 518
+**ROLL NO.: 518**
 
 3D MODEL :
 
@@ -80,7 +80,8 @@ BILL OF MATERIALS(BOM);
 | --- | --- | --- | --- | --- | --- |
 | 1. | BASE | Acrylic sheet | Tough, high strength(20\*15\*4.5)cm | 1 | Cutting |
 |2. |DC MOTORS|-|12V,10rpm|4|-|
-| 3.  |Micro servo motor   | - | 5gm-cm, 360⁰ | 1 | - |
+| 3.  |BLUETOOTH MODULE   | - | HC-05/06 | 1 | - |
+
 
 CIRCUIT DIAGRAM:
 ![](https://cdn.instructables.com/FHH/JNDS/INW1AO9Q/FHHJNDSINW1AO9Q.LARGE.jpg?auto=webp&&frame=1&width=1024&height=1024&fit=bounds)
@@ -93,7 +94,7 @@ FLOW CHART :
 
 
 SUBSYSTEM 4
-### EKNATH NAIK
+NAME: EKNATH NAIK
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/almcamcklszmcklsm.png)
 
 ### CIRCUIT DIAGRAM
