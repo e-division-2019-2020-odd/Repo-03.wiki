@@ -83,8 +83,9 @@ BILL OF MATERIALS(BOM);
 | 3.  |Micro servo motor   | - | 5gm-cm, 360⁰ | 1 | - |
 
 CIRCUIT DIAGRAM:
+![](https://cdn.instructables.com/FHH/JNDS/INW1AO9Q/FHHJNDSINW1AO9Q.LARGE.jpg?auto=webp&&frame=1&width=1024&height=1024&fit=bounds)
 
-
+FLOW CHART : 
 
 
 
