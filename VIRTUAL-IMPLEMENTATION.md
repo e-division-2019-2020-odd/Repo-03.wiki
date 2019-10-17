@@ -121,3 +121,5 @@ BILL OF MATERIALS(BOM);
 | --- | --- | --- | --- | --- | --- |
 |  1. | Gripper | Acrylic sheet | Tough,high strength(20\*20\*20)cm |    1 | Cutting |
 |  2. | Micro servo motor |        - | 5 gm-cm,360⁰ |     1 |      - |
+
+CIRCUIT DIAGRAM:
