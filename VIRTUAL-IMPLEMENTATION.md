@@ -95,8 +95,7 @@ FLOW CHART :
 
 SUBSYSTEM 4
 NAME: EKNATH NAIK
-![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/almcamcklszmcklsm.png)
-
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/FINAL%20ARM%204.png)
 ### CIRCUIT DIAGRAM
 ![](https://camo.githubusercontent.com/bd3f9a4ce2fec186779c18798a7a1eb152c52f23/68747470733a2f2f7777772e616c6c61626f757463697263756974732e636f6d2f75706c6f6164732f61727469636c65732f736572766f2d61726475696e6f5f2e6a7067)
 
