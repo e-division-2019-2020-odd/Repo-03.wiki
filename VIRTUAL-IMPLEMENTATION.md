@@ -30,8 +30,7 @@ FLOWCHART:
 
 CIRCUIT DIAGRAM:
 
-![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/circuit.jpg)
-
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/CIRCUIT%20NEW.png)
 
 SUB-SYSTEM:2
 
