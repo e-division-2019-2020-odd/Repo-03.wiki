@@ -123,3 +123,4 @@ BILL OF MATERIALS(BOM);
 |  2. | Micro servo motor |        - | 5 gm-cm,360⁰ |     1 |      - |
 
 CIRCUIT DIAGRAM:
+![](https://www.allaboutcircuits.com/uploads/articles/servo-arduino_.jpg)
