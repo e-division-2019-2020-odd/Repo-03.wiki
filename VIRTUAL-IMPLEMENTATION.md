@@ -59,6 +59,9 @@ FLOW CHART:
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/flow%20chat1.png)
 
 
+CIRCUIT DIAGRAM
+![](https://www.allaboutcircuits.com/uploads/articles/servo-arduino_.jpg)
+
 SUB-SYSTEM:3
 
 NAME: SUSHILKUMAR.MADIKAR
