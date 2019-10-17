@@ -70,7 +70,7 @@ CIRCUIT DIAGRAM
 
 3D MODEL :
 
-
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/Screenshot%20(5).png)
 
 
 
