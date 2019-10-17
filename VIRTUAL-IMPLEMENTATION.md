@@ -89,13 +89,6 @@ CIRCUIT DIAGRAM:
 
 SUBSYSTEM 4.
 
-EKNATH NAIK 
-
-ROLL NO. 501
-![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/FINAL%20ARM%202.png)
-
-
-
 
 
 | Sl no. | Part name | Materials with which the part is made | Description about the part | Quantity required | Fabrication |
