@@ -92,11 +92,20 @@ FLOW CHART :
 
 
 
-SUBSYSTEM 4.
+
+SUBSYSTEM 4
+### EKNATH NAIK
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/almcamcklszmcklsm.png)
+
+### CIRCUIT DIAGRAM
+![](https://camo.githubusercontent.com/bd3f9a4ce2fec186779c18798a7a1eb152c52f23/68747470733a2f2f7777772e616c6c61626f757463697263756974732e636f6d2f75706c6f6164732f61727469636c65732f736572766f2d61726475696e6f5f2e6a7067)
 
 
+BILL OF MATERIALS(BOM);
 
 | Sl no. | Part name | Materials with which the part is made | Description about the part | Quantity required | Fabrication |
 | --- | --- | --- | --- | --- | --- |
-| 1. |  FORE Arm | Acrylic sheet | Tough, high strength(20\*20\*30)cm | 1 | Cutting |
-| 2.  |Micro servo motor   |  | 5gm-cm, 360⁰ | 1 | - |
+| 1. | BASE | Acrylic sheet | Tough, high strength(20\*15\*4.5)cm | 1 | Cutting |
+|2. |DC MOTORS|-|12V,10rpm|4|-|
+| 3.  |Micro servo motor   | - | 5gm-cm, 360⁰ | 1 | - |
+
