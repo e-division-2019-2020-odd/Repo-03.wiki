@@ -20,6 +20,8 @@ BILL OF MATERIALS
 |---|---|---|---|---|---|
 |1|WHEEL|PLASTIC|40*20|4|CUTTING|
 |2|DC MOTORS|-|12V,10rpm|4|-|
+|3|ARDUINO|-|ARDUINO MEGA 2560|1|-|
+|4|BREAD BOARD|-|-|-|
 
 FLOWCHART:
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/FLOWCHART.png)
