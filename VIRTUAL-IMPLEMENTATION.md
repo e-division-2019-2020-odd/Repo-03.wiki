@@ -21,7 +21,9 @@ BILL OF MATERIALS
 |1|WHEEL|PLASTIC|40*20|4|CUTTING|
 |2|DC MOTORS|-|12V,10rpm|4|-|
 |3|ARDUINO|-|ARDUINO MEGA 2560 5*5*5cm|1|-|
-|4|BREAD BOARD|-|-|-|
+|4|BREAD BOARD|-|-|1|-|
+|5|BLUETOOTH MODEL|-|-|1|-|
+|6|ULTRASONIC SENSOR|-|-|1|-|
 
 FLOWCHART:
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/FLOWCHART.png)
@@ -30,7 +32,7 @@ FLOWCHART:
 
 CIRCUIT DIAGRAM:
 
-![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/CIRCUIT%20NEW.png)
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/circuit_5.png)
 
 **SUB-SYSTEM:2**
 
@@ -119,8 +121,3 @@ BILL OF MATERIALS(BOM);
 | --- | --- | --- | --- | --- | --- |
 |  1. | Gripper | Acrylic sheet | Tough,high strength(20\*20\*20)cm |    1 | Cutting |
 |  2. | Micro servo motor |        - | 5 gm-cm,360⁰ |     1 |      - |
-
-FLOW CHART:
-![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/gripper%20fc.png)
-
-CIRCUIT DIAGRAM:
