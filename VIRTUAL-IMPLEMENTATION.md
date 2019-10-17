@@ -107,3 +107,15 @@ BILL OF MATERIALS(BOM);
 | 1. | BASE | Acrylic sheet | Tough, high strength(20\*15\*4.5)cm | 1 | Cutting |
 | 3.  |Micro servo motor   | - | 5gm-cm, 360⁰ | 1 | - |
 
+**SUB-SYSTEM:4**
+
+**NAME: SHREYA KATWE**
+
+**ROLL NO.: 561**
+
+BILL OF MATERIALS(BOM);
+
+| SL NO | Part Name | Materials with which part is made | Description about the part | Quantity required | Fabrication process if needed |
+| --- | --- | --- | --- | --- | --- |
+|  1. | Gripper | Acrylic sheet | Tough,high strength(20\*20\*20)cm |    1 | Cutting |
+|  2. | Micro servo motor |        - | 5 gm-cm,360⁰ |     1 |      - |
