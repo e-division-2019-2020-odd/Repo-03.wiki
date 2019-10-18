@@ -122,5 +122,9 @@ BILL OF MATERIALS(BOM);
 |  1. | Gripper | Acrylic sheet | Tough,high strength(20\*20\*20)cm |    1 | Cutting |
 |  2. | Micro servo motor |        - | 5 gm-cm,360⁰ |     1 |      - |
 
+FLOW CHART:
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/gripper%20fc.png)
+
+
 CIRCUIT DIAGRAM:
 ![](https://www.allaboutcircuits.com/uploads/articles/servo-arduino_.jpg)
