@@ -123,7 +123,7 @@ BILL OF MATERIALS(BOM);
 |  2. | Micro servo motor |        - | 5 gm-cm,360⁰ |     1 |      - |
 
 FLOW CHART:
-![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/gripper%20fc.png)
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/new%20gripper.jpg)
 
 
 CIRCUIT DIAGRAM:
