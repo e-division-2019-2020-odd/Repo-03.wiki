@@ -115,6 +115,9 @@ BILL OF MATERIALS(BOM);
 
 **ROLL NO.: 561**
 
+3D MODELLING
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/image%203%20(3).jpeg)
+
 BILL OF MATERIALS(BOM);
 
 | SL NO | Part Name | Materials with which part is made | Description about the part | Quantity required | Fabrication process if needed |
