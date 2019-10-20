@@ -117,6 +117,8 @@ BILL OF MATERIALS(BOM);
 
 3D MODELLING
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/image%203%20(3).jpeg)
+![](https://web.whatsapp.com/#)
+
 
 BILL OF MATERIALS(BOM);
 
@@ -154,7 +156,7 @@ FINAL FLOWCHART
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/FINAL_FLOWCHART.png)
 
-CIRCUIT DIAGRAM
+FINAL CIRCUIT DIAGRAM
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/final_circuit.png)
 
