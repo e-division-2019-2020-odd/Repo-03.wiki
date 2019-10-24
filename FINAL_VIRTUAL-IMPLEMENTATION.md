@@ -5,8 +5,8 @@ BILL OF MATERIALS
 
 |SL NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE UP OF|DESCRIPTION ABOUT THE PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED|
 |---|---|---|---|---|---|
-|1.|Wheel|Plastic|40*20|4|Cutting|
-|2.|DC Motors|-|12V,10rpm|4|-|
+|1.|Wheel|Rubber|40*20|4|Cutting|
+|2.|DC Motors|-|12V,30rpm|4|-|
 |3.|ARDUINO|-|ARDUINO MEGA 2560 (5*5*5)cm|1|-|
 |4.|Bread board|-|-|1|-|
 |5.|Bluetooth module|-| HC-05/06 |1|-|
