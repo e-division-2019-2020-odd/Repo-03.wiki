@@ -21,6 +21,8 @@ BILL OF MATERIALS
 | 9.  |Micro servo motor   |  | 5gm-cm, 360⁰ | 3| - |
 | 10. | SIDE ARM| Acrylic sheet | Tough, high strength(20\*15\*4.5)cm | 1 | Cutting |
 |  11. | Gripper | Acrylic sheet | Tough,high strength(20\*20\*20)cm |    1 | Cutting |
+| 12. | Jumper wire |  | Male Female | |
+| 13. | Nuts and bolts | | | |
 
 
 FLOWCHART:
