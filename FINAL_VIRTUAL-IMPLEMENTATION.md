@@ -27,7 +27,7 @@ BILL OF MATERIALS
 
 FLOWCHART:
 
-![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/FLOWCHART3.jpg)
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/FLOWCHART123.jpg)
 
 CIRCUIT DIAGRAM:
 
