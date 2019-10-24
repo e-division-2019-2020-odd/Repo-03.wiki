@@ -116,9 +116,7 @@ BILL OF MATERIALS(BOM);
 **ROLL NO.: 561**
 
 3D MODELLING
-![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/image%203%20(3).jpeg)
-![](https://web.whatsapp.com/#)
-
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/NEW%20GRIPPER1.jpg)
 
 BILL OF MATERIALS(BOM);
 
