@@ -1,9 +1,8 @@
 ASSEMBLED 3D MODEL:
 
-![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/hatr.jpg)
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/fuego1.png)
 
-
-![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/2222222.png)
+![](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/Untitled.png)
 
 ### FINAL BILL OF MATERIALS
 BILL OF MATERIALS
