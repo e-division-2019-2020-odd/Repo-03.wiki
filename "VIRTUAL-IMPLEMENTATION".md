@@ -16,3 +16,53 @@ Sprint 1: Base
 |   | 4 | 5 mm acrylic sheet | 26 cm\*5 cm |
 |   | 5 | 4 mm acrylic sheet | 12 cm \*7 cm |
 |   | 6 | 4 mm acrylic sheet | 5 cm\*5 cm |
+
+
+##MOTOR SIZING
+
+
+Battery :50 grams
+
+Arduino board :25 grams
+
+IR sensor :8 grams
+
+Bread board :39 grams
+
+Body(chassis) :272 grams
+
+DC motor :100 grams
+
+Total Approximate weight=500 grams
+
+Force=m*weight
+
+let m be the co-efficient of friction
+
+Force=0.5*0.5
+
+=0.25N
+
+Torque=force*radius
+
+=0.25*3.5
+=0.875 kg/cm
+
+FOS=1.5
+
+THEREFORE
+
+TORQUE=1.5*0.875=1.3 kg/cm
+
+AS PER ABOVE CALCULATIONS WE REQUIRE DC MOTORS OF 100rpm
+
+##BATTERY SIZING
+
+=0.5*3
+
+=1.5*3MOTORS
+
+=4.5Ah
+=12V
+
+
