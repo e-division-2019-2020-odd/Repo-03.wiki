@@ -6,16 +6,20 @@ Sprint 1: Base
 | --- | --- | --- | --- |
 | 1 | 1 | 5mm acrylic sheet | 20 cm*20 cm |
 |   | 2 | DC motor | 3|
-|   | 3 | bluetooth module | 1 |
-|   | 4 | nut | 20 |
-|   | 5 | bolt | m4 bolt |
+|   | 3 | Bluetooth module | 1 |
+|   | 4 | Nut | 20 |
+|   | 5 | Bolt | M4 bolt |
 |   | 6 | 2 channel relay module | 2 | 
+|   | 7 | L-clamp | 1/2 inch 4 unit |
 |  2 | 1 | 15 mm M4 nuts & bolt | 25 |
 |   | 2 | 20 mm M3 nut & bolts | 20 |
 |   | 3 | 4 mm washer | 35 |
 |   | 4 | 5 mm acrylic sheet | 26 cm\*5 cm |
 |   | 5 | 4 mm acrylic sheet | 12 cm \*7 cm |
 |   | 6 | 4 mm acrylic sheet | 5 cm\*5 cm |
+|   | 7 | Male to female & female to female | 20 units |
+| 3 | 1 | Acrylic sheet | 8*8 cm 1 units |
+|   | 2 | 2mm nuts and bolts | 10 unit |
 
 
 ## MOTOR SIZING
