@@ -71,3 +71,5 @@ AS PER ABOVE CALCULATIONS WE REQUIRE DC MOTORS OF 100rpm.
 
 AS PER ABOVE CALCULATIONS WE REQUIRE BATTERY OF 12 Volts..
 
+Zip file of 3d model
+[ZIP file](https://github.com/e-division-2019-2020-odd/Repo-03/blob/master/assembly.zip)
